@@ -1,0 +1,85 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F6FF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🖼 IMAGE PREVIEW CARD -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp">
+
+            <ImageView
+                android:id="@+id/imgPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:background="#EDE7F6"/>
+            <!-- ⬆️ BUANG android:src UNTUK ELAK ERROR -->
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- 📷 CAMERA BUTTON -->
+        <Button
+            android:id="@+id/btnCamera"
+            android:text="📷 Take Photo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- 🖼 GALLERY BUTTON -->
+        <Button
+            android:id="@+id/btnPickImage"
+            android:text="🖼 Pick Image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+        <!-- 📍 BLOCK / LOCATION (HASIL QR) -->
+        <EditText
+            android:id="@+id/etBlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Block / Location (Scan QR)"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 📝 TITLE -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:hint="Complaint Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 📝 DESCRIPTION -->
+        <EditText
+            android:id="@+id/etDesc"
+            android:hint="Description"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- 🚀 SUBMIT -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:text="Submit Complaint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6A4FB3"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>
+
